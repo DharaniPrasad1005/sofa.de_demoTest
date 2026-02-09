@@ -1,0 +1,22 @@
+{
+  "name": "sofa.de_demotest",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DharaniPrasad1005/sofa.de_demoTest.git"
+  },
+  "author": "DharaniPrasad1005",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/DharaniPrasad1005/sofa.de_demoTest/issues"
+  },
+  "homepage": "https://github.com/DharaniPrasad1005/sofa.de_demoTest#readme",
+  "dependencies": {
+    "playwright": "^1.58.2"
+  }
+}
